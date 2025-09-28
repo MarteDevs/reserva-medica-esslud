@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "561564693023",
+    "project_id": "reservamedica-2f16b",
+    "storage_bucket": "reservamedica-2f16b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561564693023:android:53e4dc83768f65e64ddb2a",
+        "android_client_info": {
+          "package_name": "com.mars.reservamedica"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqaMbR6XYjod3C2E_xPI-bw-rxnc5ipjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
