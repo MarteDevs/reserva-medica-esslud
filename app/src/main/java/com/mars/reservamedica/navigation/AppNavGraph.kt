@@ -5,6 +5,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import com.mars.reservamedica.core.ViewModel.MainViewModel
 import com.mars.reservamedica.navigation.Screen
+import com.mars.reservamedica.navigation.routes.detailRoute
 import com.mars.reservamedica.navigation.routes.homeRoute
 import com.mars.reservamedica.navigation.routes.introRoute
 
@@ -26,5 +27,11 @@ fun AppNavGraph(
             }
         )
         homeRoute(vm = vm)
+
+
+        detailRoute(
+            nav = nav,
+            onBack = { nav.popBackStack() }
+        )
     }
 }

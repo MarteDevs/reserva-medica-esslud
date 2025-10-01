@@ -141,6 +141,7 @@ fun DoctorRow(
 ) {
     Box(
         Modifier
+            .padding(16.dp)
             .fillMaxWidth()
             .heightIn(min = 260.dp)
     ) {

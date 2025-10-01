@@ -36,6 +36,7 @@ import coil.compose.SubcomposeAsyncImage
 import coil.compose.rememberAsyncImagePainter
 import com.mars.reservamedica.core.model.CategoryModel
 import com.mars.reservamedica.R
+import com.mars.reservamedica.core.model.DoctorModel
 
 private const val TAG = "CategoryItem"
 
@@ -107,7 +108,7 @@ private fun CategoryItemPreview(){
 }
 
 @Composable
-fun CategoryRow(items: List<CategoryModel>){
+fun CategoryRow(items: List<CategoryModel>, onClick: (DoctorModel) -> Unit){
    Box(
        Modifier.fillMaxWidth().heightIn(min = 100.dp)
    ){

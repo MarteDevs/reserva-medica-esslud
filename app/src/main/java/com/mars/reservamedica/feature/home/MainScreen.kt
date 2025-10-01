@@ -13,11 +13,14 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.mars.reservamedica.core.ViewModel.MainViewModel
+import com.mars.reservamedica.core.model.DoctorModel
 
 
 @Composable
 
-fun MainScreen( viewModel: MainViewModel
+fun MainScreen(
+    viewModel: MainViewModel,
+    onOpenDoctorDetail: (DoctorModel) -> Unit
 
 ){
     val categories by viewModel.category.observeAsState(initial = emptyList())
@@ -45,7 +48,7 @@ fun MainScreen( viewModel: MainViewModel
             item { HomeHeader()}
             item { Banner()}
             item { SectionHeader(title = "Especialidades Medicas", onSeeAll = null)}
-            item { CategoryRow( items = categories) }
+            item { CategoryRow( items = categories, onClick = onOpenDoctorDetail) }
             item { SectionHeader(title = "Medicos Disponibles", onSeeAll = {})}
             item {
                 DoctorRow(
